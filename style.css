@@ -131,6 +131,16 @@ a  { color: inherit; text-decoration: none; }
   letter-spacing: -0.015em;
 }
 
+.hero__sub {
+  font-size: clamp(14px, 2.2vw, 16px);
+  color: var(--label);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  max-width: 400px;
+  line-height: 1.5;
+  margin-top: -4px;
+}
+
 /* ─── Island stage (hero centerpiece) ───────────────────────────────── */
 .island-stage {
   margin-top: 64px;
@@ -556,6 +566,43 @@ a  { color: inherit; text-decoration: none; }
   stroke-linejoin: round;
 }
 
+/* ─── Platform grid ──────────────────────────────────────────────────── */
+.platforms-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+  margin-top: 40px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+@media (max-width: 640px) {
+  .platforms-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+.platform-tile {
+  background: var(--white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 18px 8px;
+  text-align: center;
+}
+.platform-tile svg { width: 20px; height: 20px; }
+.platform-tile__name {
+  font-size: 10px;
+  color: var(--label);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
 /* ─── Features (StandBy etc.) ────────────────────────────────────────── */
 .features-grid {
   display: grid;
@@ -572,15 +619,15 @@ a  { color: inherit; text-decoration: none; }
   padding: 36px 0;
   border-bottom: 1px solid var(--border);
 }
-.features-grid .feature:not(:last-child) {
+.features-grid .feature:not(:nth-child(3n)):not(:last-child) {
   border-right: 1px solid var(--border);
   padding-right: 32px;
 }
-.features-grid .feature + .feature { padding-left: 32px; }
+.features-grid .feature:not(:nth-child(3n+1)) { padding-left: 32px; }
 
 @media (max-width: 640px) {
-  .features-grid .feature:not(:last-child) { border-right: none; padding-right: 0; }
-  .features-grid .feature + .feature { padding-left: 0; }
+  .features-grid .feature:not(:nth-child(3n)):not(:last-child) { border-right: none; padding-right: 0; }
+  .features-grid .feature:not(:nth-child(3n+1)) { padding-left: 0; }
 }
 
 .feature__icon { color: var(--black); margin-bottom: 14px; }
@@ -839,6 +886,93 @@ footer {
   line-height: 1.65;
   margin-bottom: 4px;
 }
+
+/* ─── Pricing ────────────────────────────────────────────────────────── */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  margin-top: 52px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+@media (max-width: 600px) {
+  .pricing-grid { grid-template-columns: 1fr; }
+}
+
+.pricing-card {
+  background: var(--white);
+  padding: 40px 36px 44px;
+}
+.pricing-card--pro {
+  background: var(--black);
+  color: var(--white);
+}
+
+.pricing-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--label);
+  margin-bottom: 20px;
+}
+.pricing-card--pro .pricing-label { color: rgba(255,255,255,0.45); }
+
+.pricing-price {
+  font-size: clamp(32px, 5vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.pricing-period {
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+.pricing-price-yearly {
+  font-size: 15px;
+  color: var(--label);
+  margin-bottom: 4px;
+}
+.pricing-card--pro .pricing-price-yearly { color: rgba(255,255,255,0.45); }
+
+.pricing-trial {
+  font-size: 14px;
+  color: var(--label);
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+.pricing-card--pro .pricing-trial { color: rgba(255,255,255,0.45); }
+
+.pricing-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--border);
+  padding-top: 24px;
+}
+.pricing-card--pro .pricing-features { border-color: rgba(255,255,255,0.1); }
+
+.pricing-features li {
+  font-size: 15px;
+  line-height: 1.5;
+  padding: 5px 0;
+  color: #2C2C2E;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.pricing-card--pro .pricing-features li { color: rgba(255,255,255,0.8); }
+.pricing-features li::before {
+  content: "–";
+  color: var(--label);
+  flex-shrink: 0;
+}
+.pricing-card--pro .pricing-features li::before { color: rgba(255,255,255,0.3); }
 
 /* ─── Prefers-reduced-motion ─────────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
