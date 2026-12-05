@@ -19,7 +19,7 @@ When you connect a source, you enter details so the server can read your stats o
 | App Store Connect | An App Store Connect API key (Issuer ID, Key ID, private key), an app's bundle ID, and optionally your vendor number |
 | GitHub | A repository name and, optionally, an access token |
 | Shopify | Your store's myshopify.com address and the Client ID and Client secret of an app you create for your own store. The server uses them to get a read-only access token that renews daily |
-| Spotify | Your Spotify artist link. We read your artist name from Spotify's public embed information, then public numbers from Deezer (fans, releases) and Last.fm (listeners and plays). No Spotify sign-in |
+| RevenueCat | Your RevenueCat project App ID and a read-only secret API key |
 | Stripe | A restricted, read-only API key |
 | Mailchimp | An API key |
 | Loops | An API key |
@@ -39,7 +39,7 @@ These are used only to fetch your stats. We never use them for anything else.
 - **Widget link.** The counter widget fetches your counter from the server with a random, read-only link stored on your iPhone. It can only read that one number.
 
 ### Information from the services you connect
-The server reads stats from YouTube, Instagram, TikTok, Shopify, App Store Connect, GitHub, and Hacker News using the details above. For Instagram and TikTok that's the views, likes and comments of the posts you choose to track; it can't post or change anything on your accounts. For Shopify and Stripe it reads order or payment counts, sales or revenue totals, and new-customer counts, plus your newest product's name to start tracking it; it doesn't store your customers' names, emails, addresses, or payment details, and it can't change your store or move money. For Mailchimp and Loops it reads campaign names and totals (opens, clicks, unsubscribes) and, for Mailchimp, your audience size, never the subscriber list. For PostHog it reads totals (page views, visitors, sessions), never individual people. For Product Hunt and X it reads your launches or posts and their public counts. If you set up App Store Server Notifications, Apple sends the server signed notifications about purchases, renewals, and refunds in your app. The server checks each notification's signature, adds it to a count, and keeps only the notification's ID (to avoid counting it twice). It does not store your customers' transaction details.
+The server reads stats from YouTube, Instagram, TikTok, Shopify, App Store Connect, GitHub, and Hacker News using the details above. For Instagram and TikTok that's the views, likes and comments of the posts you choose to track; it can't post or change anything on your accounts. For Shopify and Stripe it reads order or payment counts, sales or revenue totals, and new-customer counts, plus your newest product's name to start tracking it; it doesn't store your customers' names, emails, addresses, or payment details, and it can't change your store or move money. For Mailchimp and Loops it reads campaign names and totals (opens, clicks, unsubscribes) and, for Mailchimp, your audience size, never the subscriber list. For PostHog it reads totals (page views, visitors, sessions), never individual people. For Product Hunt and X it reads your launches or posts and their public counts. For RevenueCat it reads subscription revenue metrics (MRR, active subscriptions, new subscriptions, churn); it doesn't store your customers' names, emails, or payment details. If you set up App Store Server Notifications, Apple sends the server signed notifications about purchases, renewals, and refunds in your app. The server checks each notification's signature, adds it to a count, and keeps only the notification's ID (to avoid counting it twice). It does not store your customers' transaction details.
 
 ### What we don't collect
 No name, email, phone number, contacts, location, photos, or browsing history. No advertising identifiers. No analytics or crash-reporting SDKs. We don't track you across other apps or websites.
@@ -66,7 +66,7 @@ No name, email, phone number, contacts, location, photos, or browsing history. N
 
 We don't sell or rent your information, and we don't share it for advertising. It only reaches:
 
-- **The services you connect** (Google/YouTube, Meta/Instagram/Facebook, TikTok, X, Spotify, Deezer, Last.fm, Shopify, Stripe, Mailchimp, Loops, Product Hunt, PostHog, Apple App Store Connect, GitHub, Hacker News), and only when the server asks them for your stats using the details you provided.
+- **The services you connect** (Google/YouTube, Meta/Instagram/Facebook, TikTok, X, RevenueCat, Shopify, Stripe, Mailchimp, Loops, Product Hunt, PostHog, Apple App Store Connect, GitHub, Hacker News), and only when the server asks them for your stats using the details you provided.
 - **Apple Push Notification service**, to deliver Live Activity updates and notifications.
 - **Apple's App Store**, which processes subscription payments. We only receive the signed purchase record described above.
 - **Oracle Cloud**, which hosts the server and stores its database.

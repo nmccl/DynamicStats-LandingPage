@@ -6,7 +6,7 @@ These terms are an agreement between you and Noah McClung ("we", "us") about you
 
 ## 1. What the service does
 
-Dynamic Stats reads statistics from services you connect (such as YouTube, Instagram, TikTok, X, Spotify, Shopify, Stripe, Mailchimp, Loops, Product Hunt, PostHog, App Store Connect, GitHub, and Hacker News) and shows them in the app, in widgets, and in a Live Activity on your iPhone for up to 8 hours at a time.
+Dynamic Stats reads statistics from services you connect (such as YouTube, Instagram, TikTok, X, RevenueCat, Shopify, Stripe, Mailchimp, Loops, Product Hunt, PostHog, App Store Connect, GitHub, and Hacker News) and shows them in the app, in widgets, and in a Live Activity on your iPhone for up to 8 hours at a time.
 
 ## 2. Free features, the 7-day Pro period, and Dynamic Stats Pro
 
@@ -23,7 +23,7 @@ Dynamic Stats reads statistics from services you connect (such as YouTube, Insta
 
 - You may only connect accounts, apps, channels, and repositories that you own or are authorized to access.
 - You are responsible for the API keys and tokens you provide. Give them only the access the setup guide asks for, and revoke them with their provider if you think they've been exposed.
-- You are responsible for complying with the terms of every service you connect. These include the [YouTube Terms of Service](https://www.youtube.com/t/terms), Apple's developer agreements, [Shopify's Terms of Service](https://www.shopify.com/legal/terms), [GitHub's Terms of Service](https://docs.github.com/site-policy/github-terms/github-terms-of-service), and Meta's and TikTok's terms. Some services charge you for API access (for example X bills reads to your own developer account); those charges are between you and that service. Music numbers come from Deezer and Last.fm, not Spotify, and are labeled that way. Dynamic Stats is not affiliated with or endorsed by Google, YouTube, Meta, Instagram, TikTok, X, Spotify, Deezer, Last.fm, Shopify, Stripe, Mailchimp, Loops, Product Hunt, PostHog, Apple, GitHub, or Y Combinator.
+- You are responsible for complying with the terms of every service you connect. These include the [YouTube Terms of Service](https://www.youtube.com/t/terms), Apple's developer agreements, [Shopify's Terms of Service](https://www.shopify.com/legal/terms), [GitHub's Terms of Service](https://docs.github.com/site-policy/github-terms/github-terms-of-service), and Meta's and TikTok's terms. Some services charge you for API access (for example X bills reads to your own developer account); those charges are between you and that service. Dynamic Stats is not affiliated with or endorsed by Google, YouTube, Meta, Instagram, TikTok, X, RevenueCat, Shopify, Stripe, Mailchimp, Loops, Product Hunt, PostHog, Apple, GitHub, or Y Combinator.
 
 ## 4. Acceptable use
 
