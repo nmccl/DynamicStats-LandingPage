@@ -36,9 +36,34 @@
         <a href="terms.html">Terms</a>
       </span>
       <a href="#" class="nav-download" id="nav-app-store-link" aria-label="Download on the App Store">Download</a>
+      <button class="nav-menu-btn" id="nav-menu-btn" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <line x1="2" y1="5" x2="16" y2="5"/>
+          <line x1="2" y1="9" x2="16" y2="9"/>
+          <line x1="2" y1="13" x2="16" y2="13"/>
+        </svg>
+      </button>
     </div>
   </div>
 </nav>
+
+<!-- ═══════════════════════ NAV OVERLAY ═══════════════════════ -->
+<div class="nav-overlay" id="nav-overlay" aria-hidden="true">
+  <button class="nav-overlay__close" id="nav-overlay-close" aria-label="Close menu">
+    <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <line x1="3" y1="3" x2="15" y2="15"/>
+      <line x1="15" y1="3" x2="3" y2="15"/>
+    </svg>
+  </button>
+  <div class="nav-overlay__links">
+    <a href="updates.html">Updates</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </div>
+  <div class="nav-overlay__download">
+    <a href="#" id="nav-overlay-app-store-link">Download</a>
+  </div>
+</div>
 
 <!-- ═══════════════════════ HERO ═══════════════════════ -->
 <section class="hero" aria-label="Hero">
@@ -86,88 +111,42 @@
 
 </section>
 
-<!-- ═══════════════════════ MODES ═══════════════════════ -->
-<section class="section" aria-labelledby="modes-heading">
+<!-- ═══════════════════════ PLATFORMS ═══════════════════════ -->
+<section class="section" aria-labelledby="platforms-heading">
   <div class="wrap">
     <p class="section-eyebrow reveal">Every platform</p>
-    <h2 class="section-heading reveal" id="modes-heading">14 platforms.<br>Zero configuration.</h2>
-    <p class="section-sub reveal">Connect once. It starts automatically when you post. No need to open the app.</p>
+    <h2 class="section-heading reveal" id="platforms-heading">14 platforms.<br>Zero configuration.</h2>
+    <p class="section-sub reveal">Connect once and walk away. The island shows up on its own when you publish or ship.</p>
 
-    <div class="platforms-grid reveal" aria-label="Supported platforms">
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
-        <span class="platform-tile__name">YouTube</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-        <span class="platform-tile__name">Instagram</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17a4 4 0 1 0 4-4V3a7 7 0 0 0 7 7"/></svg>
-        <span class="platform-tile__name">TikTok</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg>
-        <span class="platform-tile__name">X</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 7H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
-        <span class="platform-tile__name">RevenueCat</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
-        <span class="platform-tile__name">Shopify</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h2M10 15h4"/></svg>
-        <span class="platform-tile__name">Stripe</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
-        <span class="platform-tile__name">Mailchimp</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 014-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 01-4 4H3"/></svg>
-        <span class="platform-tile__name">Loops</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l10 20H2L12 2z"/></svg>
-        <span class="platform-tile__name">Product Hunt</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
-        <span class="platform-tile__name">PostHog</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="14" height="14" rx="3"/><circle cx="17" cy="7" r="4" fill="none"/><circle cx="17" cy="7" r="1.5" fill="currentColor" stroke="none"/></svg>
-        <span class="platform-tile__name">App Store</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6L4 12l4 6"/><path d="M16 6l4 6-4 6"/><path d="M13 3l-2 18"/></svg>
-        <span class="platform-tile__name">GitHub</span>
-      </div>
-      <div class="platform-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 8l5 5 5-5M12 13v5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="platform-tile__name">Hacker News</span>
-      </div>
+    <div class="platforms-tabs reveal" id="platforms-tabs" aria-label="Supported platforms" role="tablist">
+      <button class="ptab is-active" data-pid="youtube"      role="tab" aria-selected="true"  aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/youtube/8E8E93"       alt="YouTube"      loading="lazy"><span class="ptab__name">YouTube</span></button>
+      <button class="ptab"           data-pid="instagram"    role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/instagram/8E8E93"     alt="Instagram"    loading="lazy"><span class="ptab__name">Instagram</span></button>
+      <button class="ptab"           data-pid="tiktok"       role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/tiktok/8E8E93"        alt="TikTok"       loading="lazy"><span class="ptab__name">TikTok</span></button>
+      <button class="ptab"           data-pid="x"            role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/x/8E8E93"             alt="X"            loading="lazy"><span class="ptab__name">X</span></button>
+      <button class="ptab"           data-pid="revenuecat"   role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/revenuecat/8E8E93"    alt="RevenueCat"   loading="lazy"><span class="ptab__name">RevenueCat</span></button>
+      <button class="ptab"           data-pid="shopify"      role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/shopify/8E8E93"       alt="Shopify"      loading="lazy"><span class="ptab__name">Shopify</span></button>
+      <button class="ptab"           data-pid="stripe"       role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/stripe/8E8E93"        alt="Stripe"       loading="lazy"><span class="ptab__name">Stripe</span></button>
+      <button class="ptab"           data-pid="mailchimp"    role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/mailchimp/8E8E93"     alt="Mailchimp"    loading="lazy"><span class="ptab__name">Mailchimp</span></button>
+      <button class="ptab"           data-pid="loops"        role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/loops/8E8E93"         alt="Loops"        loading="lazy"><span class="ptab__name">Loops</span></button>
+      <button class="ptab"           data-pid="producthunt"  role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/producthunt/8E8E93"   alt="Product Hunt" loading="lazy"><span class="ptab__name">Product Hunt</span></button>
+      <button class="ptab"           data-pid="posthog"      role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/posthog/8E8E93"       alt="PostHog"      loading="lazy"><span class="ptab__name">PostHog</span></button>
+      <button class="ptab"           data-pid="appstore"     role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/apple/8E8E93"        alt="App Store"    loading="lazy"><span class="ptab__name">App Store</span></button>
+      <button class="ptab"           data-pid="github"       role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/github/8E8E93"        alt="GitHub"       loading="lazy"><span class="ptab__name">GitHub</span></button>
+      <button class="ptab"           data-pid="hackernews"   role="tab" aria-selected="false" aria-controls="platform-detail"><img class="ptab__icon" src="https://cdn.simpleicons.org/ycombinator/8E8E93"   alt="Hacker News"  loading="lazy"><span class="ptab__name">Hacker News</span></button>
     </div>
 
-    <div class="modes-list">
-
-      <!-- YouTube -->
-      <div class="mode-row reveal">
-        <div class="mode-info">
-          <div class="mode-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
-          </div>
-          <h3 class="mode-name">YouTube</h3>
-          <p class="mode-tagline">Views, likes and comments on a new video — updated every 5 minutes from the moment you publish.</p>
-          <p class="mode-how">Starts automatically when you publish a public video.</p>
+    <div class="platform-detail" id="platform-detail" role="tabpanel">
+      <div class="platform-detail__inner" id="platform-detail-inner">
+        <div class="platform-detail__info">
+          <img class="platform-detail__icon" id="pd-icon" src="https://cdn.simpleicons.org/youtube/ffffff" alt="">
+          <h3 class="platform-detail__name" id="pd-name">YouTube</h3>
+          <p class="platform-detail__desc" id="pd-desc">Views, likes and comments on a new upload. Tracks from the moment you publish, updated every 5 minutes.</p>
+          <p class="platform-detail__trigger" id="pd-trigger">Starts automatically when you post a public video.</p>
         </div>
-        <div class="mode-visual">
+        <div class="platform-detail__visual" id="pd-visual">
           <div class="island-static" aria-hidden="true">
             <div class="island-static__top">
-              <span class="island-static__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg></span>
+              <span class="island-static__icon"><img src="https://cdn.simpleicons.org/youtube/ffffff" alt="" style="width:14px;height:14px;"></span>
               <span class="island-static__title">Apple Just Changed On-Device AI…</span>
               <span class="island-static__timer">3:03</span>
             </div>
@@ -180,88 +159,6 @@
           </div>
         </div>
       </div>
-
-      <!-- App Store Connect -->
-      <div class="mode-row mode-row--flip reveal">
-        <div class="mode-info">
-          <div class="mode-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="14" height="14" rx="3"/><circle cx="17" cy="7" r="4" fill="none"/><circle cx="17" cy="7" r="1.5" fill="currentColor" stroke="none"/></svg>
-          </div>
-          <h3 class="mode-name">App Store Connect</h3>
-          <p class="mode-tagline">Downloads, proceeds, purchases and review status — from submission through release.</p>
-          <p class="mode-how">Starts when a version is submitted for review, and again when it's released. Track now lets you follow sales at any time.</p>
-        </div>
-        <div class="mode-visual">
-          <div class="island-static" aria-hidden="true">
-            <div class="island-static__top">
-              <span class="island-static__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="14" height="14" rx="3"/><circle cx="17" cy="7" r="4" fill="none"/><circle cx="17" cy="7" r="1.5" fill="currentColor" stroke="none"/></svg></span>
-              <span class="island-static__title">Haze — Immersive Weather</span>
-              <span class="island-static__timer">6:59</span>
-            </div>
-            <div class="island-static__metrics">
-              <div class="island-static__metric"><span class="island-static__label">Downloads</span><span class="island-static__value">3</span></div>
-              <div class="island-static__metric"><span class="island-static__label">Purchases</span><span class="island-static__value">0</span></div>
-              <div class="island-static__metric"><span class="island-static__label">Refunds</span><span class="island-static__value">0</span></div>
-            </div>
-            <div class="island-static__sparkline"><svg viewBox="0 0 100 14" preserveAspectRatio="none"><polyline points="0,7 17,7 34,7 50,5 67,4 83,2 100,1"/></svg></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Hacker News -->
-      <div class="mode-row reveal">
-        <div class="mode-info">
-          <div class="mode-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 8l5 5 5-5M12 13v5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </div>
-          <h3 class="mode-name">Hacker News</h3>
-          <p class="mode-tagline">Rank, points and comments on your post — so you can watch a Show HN land without refreshing the page.</p>
-          <p class="mode-how">Paste your post's URL to start. No account needed.</p>
-        </div>
-        <div class="mode-visual">
-          <div class="island-static" aria-hidden="true">
-            <div class="island-static__top">
-              <span class="island-static__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 8l5 5 5-5M12 13v5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span class="island-static__title">Show HN: Dynamic Stats</span>
-              <span class="island-static__timer">0:58</span>
-            </div>
-            <div class="island-static__metrics">
-              <div class="island-static__metric"><span class="island-static__label">Rank</span><span class="island-static__value">12 ▲</span></div>
-              <div class="island-static__metric"><span class="island-static__label">Points</span><span class="island-static__value">247 ▲</span></div>
-              <div class="island-static__metric"><span class="island-static__label">Comments</span><span class="island-static__value">83</span></div>
-            </div>
-            <div class="island-static__sparkline"><svg viewBox="0 0 100 14" preserveAspectRatio="none"><polyline points="0,13 17,10 34,7 50,4.5 67,2.5 83,1.5 100,0.5"/></svg></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- GitHub -->
-      <div class="mode-row mode-row--flip reveal">
-        <div class="mode-info">
-          <div class="mode-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6L4 12l4 6"/><path d="M16 6l4 6-4 6"/><path d="M13 3l-2 18"/></svg>
-          </div>
-          <h3 class="mode-name">GitHub</h3>
-          <p class="mode-tagline">Stars, forks and release downloads — the moment you publish a release, the island starts.</p>
-          <p class="mode-how">Starts automatically when you publish a release. Works with public and private repositories.</p>
-        </div>
-        <div class="mode-visual">
-          <div class="island-static" aria-hidden="true">
-            <div class="island-static__top">
-              <span class="island-static__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6L4 12l4 6"/><path d="M16 6l4 6-4 6"/><path d="M13 3l-2 18"/></svg></span>
-              <span class="island-static__title">v1.0.0</span>
-              <span class="island-static__timer">1:05</span>
-            </div>
-            <div class="island-static__metrics">
-              <div class="island-static__metric"><span class="island-static__label">Stars</span><span class="island-static__value">384 ▲</span></div>
-              <div class="island-static__metric"><span class="island-static__label">Forks</span><span class="island-static__value">28</span></div>
-              <div class="island-static__metric"><span class="island-static__label">Downloads</span><span class="island-static__value">1.2K ▲</span></div>
-            </div>
-            <div class="island-static__sparkline"><svg viewBox="0 0 100 14" preserveAspectRatio="none"><polyline points="0,13 17,11 34,8.5 50,5.5 67,3 83,1.5 100,0.5"/></svg></div>
-          </div>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -271,16 +168,16 @@
   <div class="wrap">
     <p class="section-eyebrow reveal">Everywhere you look</p>
     <h2 class="section-heading reveal" id="features-heading">Always in sight.</h2>
-    <p class="section-sub reveal">The island is just the start. Your stats live on your Lock Screen, Home Screen, and everywhere else you look on iPhone.</p>
+    <p class="section-sub reveal">Your stats don't stay inside the app. They follow you to the Lock Screen, Home Screen, and StandBy mode.</p>
 
-    <div class="features-grid stagger">
+    <div class="features-grid stagger-scale">
 
       <div class="feature">
         <div class="feature__icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="12" width="20" height="10" rx="2"/><path d="M7 12V7a5 5 0 0110 0v5"/></svg>
         </div>
         <h3 class="feature__name">Lock Screen</h3>
-        <p class="feature__desc">A widget keeps your count on your Lock Screen at all times. When you're tracking, a Live Activity shows your live metrics for up to 8 hours.</p>
+        <p class="feature__desc">A widget sits on your Lock Screen with your latest count. During a tracking session, a Live Activity shows the full picture for up to 8 hours.</p>
       </div>
 
       <div class="feature">
@@ -288,7 +185,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><rect x="7" y="7" width="4" height="4" rx="1"/><rect x="13" y="7" width="4" height="4" rx="1"/><rect x="7" y="13" width="4" height="4" rx="1"/><rect x="13" y="13" width="4" height="4" rx="1"/></svg>
         </div>
         <h3 class="feature__name">Home Screen</h3>
-        <p class="feature__desc">A widget on your Home Screen keeps your count live — updated every 15 minutes without opening the app.</p>
+        <p class="feature__desc">Add a widget to your Home Screen and your count stays current, refreshing every 15 minutes in the background.</p>
       </div>
 
       <div class="feature">
@@ -296,23 +193,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="14" rx="3"/><path d="M7 10h10M7 14h6"/></svg>
         </div>
         <h3 class="feature__name">StandBy</h3>
-        <p class="feature__desc">Your live stats fill the screen while your iPhone charges. Big numbers, readable from across the room.</p>
-      </div>
-
-      <div class="feature feature--coming-soon">
-        <div class="feature__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="4" width="10" height="16" rx="4"/><path d="M10 2h4M10 22h4"/></svg>
-        </div>
-        <h3 class="feature__name">Apple Watch <span class="coming-soon-badge">Coming Soon</span></h3>
-        <p class="feature__desc">A complication on your watch face will keep your primary metric one wrist-raise away.</p>
-      </div>
-
-      <div class="feature feature--coming-soon">
-        <div class="feature__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M2 7h20"/><path d="M8 21h8M12 17v4"/></svg>
-        </div>
-        <h3 class="feature__name">Mac Menu Bar <span class="coming-soon-badge">Coming Soon</span></h3>
-        <p class="feature__desc">The same live number will sit quietly in your Mac's menu bar while you work — no window, no distraction.</p>
+        <p class="feature__desc">While your iPhone charges sideways, StandBy fills the screen with your live numbers. Big text, readable from across the room.</p>
       </div>
 
     </div>
@@ -324,16 +205,16 @@
   <div class="wrap">
     <p class="section-eyebrow reveal">Pro</p>
     <h2 class="section-heading reveal" id="insights-heading">Your numbers, in context.</h2>
-    <p class="section-sub reveal">Insights tracks your growth, compares it to your usual day, and calculates when you'll hit your next milestone — so you know not just what happened, but whether it was good.</p>
+    <p class="section-sub reveal">Raw numbers tell you what happened. Insights tells you if it was good. It tracks your growth, compares it to your average day, and figures out when you'll hit your next milestone.</p>
 
-    <div class="features-grid stagger">
+    <div class="features-grid stagger-scale">
 
       <div class="feature">
         <div class="feature__icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8 4 4 4-6 4 10"/></svg>
         </div>
         <h3 class="feature__name">Growth vs. your usual</h3>
-        <p class="feature__desc">See if today's views, followers, or orders are above or below your average — context that raw numbers don't give you.</p>
+        <p class="feature__desc">Every day gets a comparison to your historical average. You see quickly whether this post is outpacing your normal pace or trailing behind it.</p>
       </div>
 
       <div class="feature">
@@ -341,7 +222,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v5l3 3"/></svg>
         </div>
         <h3 class="feature__name">Engagement per view</h3>
-        <p class="feature__desc">Likes and comments as a share of views — the number that actually measures how much a video resonated.</p>
+        <p class="feature__desc">Likes and comments as a percentage of views. That ratio is what actually tells you if people cared about the video.</p>
       </div>
 
       <div class="feature">
@@ -349,7 +230,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         </div>
         <h3 class="feature__name">Milestone dates</h3>
-        <p class="feature__desc">At your current pace, when will you hit your next subscriber, follower, or star milestone? Dynamic Stats calculates it for you.</p>
+        <p class="feature__desc">Based on your recent growth rate, Dynamic Stats works out when you'll cross your next milestone. No spreadsheet needed.</p>
       </div>
 
     </div>
@@ -361,7 +242,7 @@
   <div class="wrap">
     <p class="section-eyebrow reveal">Pricing</p>
     <h2 class="section-heading reveal" id="pricing-heading">Free forever.<br>Pro when you're ready.</h2>
-    <p class="section-sub reveal">The core app is always free — no account, no sign-in needed. Subscribe to Pro to unlock live tracking, automatic starts, and Insights.</p>
+    <p class="section-sub reveal">Start for free with no account required. Pro adds live Lock Screen tracking, automatic starts, and Insights.</p>
 
     <div class="pricing-grid stagger">
 
@@ -400,64 +281,49 @@
   <div class="wrap">
     <p class="section-eyebrow reveal">Simple by design</p>
     <h2 class="section-heading reveal" id="screenshots-heading">Connect. Track. Done.</h2>
-    <p class="section-sub reveal">Connect a source once, tap Track when you ship, and the island appears. No configuration, no dashboard.</p>
+    <p class="section-sub reveal">Connect a source, tap Track when you publish, and the island appears. Three steps. That's the whole app.</p>
   </div>
 
-  <div class="screenshots-scroll" aria-label="App screenshots">
-    <div class="screenshots-inner" role="list">
+  <div class="screenshots-stage" aria-label="App screenshots" id="screenshots-stage">
+    <div class="screenshots-track" id="screenshots-track">
 
-      <div class="iphone-wrap" role="listitem">
-        <div class="iphone">
-          <div class="iphone__notch"></div>
-          <div class="iphone__screen">
-            <img src="assets/screenshots/home.png" alt="App home screen">
-          </div>
-        </div>
-        <p class="iphone-caption">Home</p>
+      <div class="screenshots-slide">
+        <img class="ss-img" src="assets/screenshots/appstore/01-lock-screen.png"   alt="Lock Screen with Live Activity"       loading="lazy">
+        <p class="ss-caption">Lock Screen</p>
       </div>
-
-      <div class="iphone-wrap" role="listitem">
-        <div class="iphone">
-          <div class="iphone__notch"></div>
-          <div class="iphone__screen">
-            <img src="assets/screenshots/youtube.png" alt="YouTube tracking: 53.4K views, 1,318 likes, 91 comments">
-          </div>
-        </div>
-        <p class="iphone-caption">Live — YouTube</p>
+      <div class="screenshots-slide">
+        <img class="ss-img" src="assets/screenshots/appstore/02-dynamic-island.png" alt="Dynamic Island live tracking"         loading="lazy">
+        <p class="ss-caption">Dynamic Island</p>
       </div>
-
-      <div class="iphone-wrap" role="listitem">
-        <div class="iphone">
-          <div class="iphone__notch"></div>
-          <div class="iphone__screen">
-            <img src="assets/screenshots/tracking.png" alt="App Store Connect tracking: 3 downloads, 0 purchases, 0 refunds">
-          </div>
-        </div>
-        <p class="iphone-caption">Live — App Store</p>
+      <div class="screenshots-slide">
+        <img class="ss-img" src="assets/screenshots/appstore/03-track.png"          alt="Track anything, any time"             loading="lazy">
+        <p class="ss-caption">Track</p>
       </div>
-
-      <div class="iphone-wrap" role="listitem">
-        <div class="iphone">
-          <div class="iphone__notch"></div>
-          <div class="iphone__screen">
-            <img src="assets/screenshots/sources.png" alt="Sources screen showing connected integrations">
-          </div>
-        </div>
-        <p class="iphone-caption">Sources</p>
+      <div class="screenshots-slide">
+        <img class="ss-img" src="assets/screenshots/appstore/04-setup.png"          alt="Easy setup with step-by-step guide"   loading="lazy">
+        <p class="ss-caption">Setup</p>
       </div>
-
-      <div class="iphone-wrap" role="listitem">
-        <div class="iphone">
-          <div class="iphone__notch"></div>
-          <div class="iphone__screen">
-            <img src="assets/screenshots/lock-screen.png" alt="Lock Screen with Live Activity showing 53.4K views">
-          </div>
-        </div>
-        <p class="iphone-caption">Lock Screen</p>
+      <div class="screenshots-slide">
+        <img class="ss-img" src="assets/screenshots/appstore/05-insights.png"       alt="Insights: growth, engagement, milestones" loading="lazy">
+        <p class="ss-caption">Insights</p>
+      </div>
+      <div class="screenshots-slide">
+        <img class="ss-img" src="assets/screenshots/appstore/06-review.png"         alt="App review status tracking"           loading="lazy">
+        <p class="ss-caption">Review Status</p>
       </div>
 
     </div>
+
+    <button class="screenshots-btn screenshots-btn--prev" id="ss-prev" aria-label="Previous screenshot" disabled>
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3L5 8l5 5"/></svg>
+    </button>
+    <button class="screenshots-btn screenshots-btn--next" id="ss-next" aria-label="Next screenshot">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l5 5-5 5"/></svg>
+    </button>
   </div>
+
+  <div class="screenshots-nav" id="screenshots-nav" aria-label="Screenshot navigation"></div>
+
 </section>
 
 <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
@@ -478,108 +344,50 @@
 
 <script>
   // ── App Store links ─────────────────────────────────────────
-  document.getElementById('app-store-link').href     = APP_STORE_URL;
-  document.getElementById('nav-app-store-link').href = APP_STORE_URL;
+  document.getElementById('app-store-link').href          = APP_STORE_URL;
+  document.getElementById('nav-app-store-link').href      = APP_STORE_URL;
+  document.getElementById('nav-overlay-app-store-link').href = APP_STORE_URL;
 
   // ── Scroll reveal ────────────────────────────────────────────
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add('in-view'); io.unobserve(e.target); }
     });
-  }, { threshold: 0.12 });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal, .stagger, .stagger-scale, .stat-reveal').forEach(el => io.observe(el));
 
-  document.querySelectorAll('.reveal, .stagger').forEach(el => io.observe(el));
+  // ── Mobile nav ───────────────────────────────────────────────
+  const menuBtn     = document.getElementById('nav-menu-btn');
+  const overlay     = document.getElementById('nav-overlay');
+  const closeBtn    = document.getElementById('nav-overlay-close');
 
-  // ── Dynamic Island animation ─────────────────────────────────
-  const ICONS = {
-    youtube:    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>`,
-    instagram:  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>`,
-    tiktok:     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17a4 4 0 1 0 4-4V3a7 7 0 0 0 7 7"/></svg>`,
-    appstore:   `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="14" height="14" rx="3"/><circle cx="17" cy="7" r="4" fill="none"/><circle cx="17" cy="7" r="1.5" fill="currentColor" stroke="none"/></svg>`,
-    hackernews: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 8l5 5 5-5M12 13v5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-    github:     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6L4 12l4 6"/><path d="M16 6l4 6-4 6"/><path d="M13 3l-2 18"/></svg>`,
-  };
+  function openMenu() {
+    overlay.classList.add('is-open');
+    overlay.setAttribute('aria-hidden', 'false');
+    menuBtn.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu() {
+    overlay.classList.remove('is-open');
+    overlay.setAttribute('aria-hidden', 'true');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+  menuBtn.addEventListener('click', openMenu);
+  closeBtn.addEventListener('click', closeMenu);
+  overlay.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
 
-  const MODES = [
-    {
-      id: 'youtube', label: 'YouTube',
-      title: 'Apple Just Changed On-Device AI…', sub: 'noah', timer: '3:03',
-      compactVal: '53.4K ▲',
-      metrics: [
-        { label: 'Views',    val: 53400, trend: ' ▲' },
-        { label: 'Likes',    val: 1318,  trend: ''   },
-        { label: 'Comments', val: 91,    trend: ''   },
-      ],
-      sparkline: [0, 4000, 12000, 24000, 36000, 47000, 53400],
-    },
-    {
-      id: 'instagram', label: 'Instagram',
-      title: 'The edit you didn\'t plan to post.', sub: 'Reel', timer: '0:33',
-      compactVal: '2.1M ▲',
-      metrics: [
-        { label: 'Views',    val: 2100000, trend: ' ▲' },
-        { label: 'Likes',    val: 84200,   trend: ' ▲' },
-        { label: 'Comments', val: 1340,    trend: ''   },
-      ],
-      sparkline: [0, 200000, 600000, 1100000, 1600000, 1950000, 2100000],
-    },
-    {
-      id: 'tiktok', label: 'TikTok',
-      title: 'Packed my bag in 60 seconds ⚡', sub: 'Video', timer: '1:17',
-      compactVal: '842K ▲',
-      metrics: [
-        { label: 'Views',    val: 842000, trend: ' ▲' },
-        { label: 'Likes',    val: 61300,  trend: ' ▲' },
-        { label: 'Comments', val: 892,    trend: ''   },
-      ],
-      sparkline: [0, 80000, 220000, 400000, 600000, 740000, 842000],
-    },
-    {
-      id: 'appstore', label: 'App Store Connect',
-      title: 'Haze — Immersive Weather', sub: 'Sales & downloads', timer: '6:59',
-      compactVal: '3',
-      metrics: [
-        { label: 'Downloads', val: 3, trend: '' },
-        { label: 'Purchases', val: 0, trend: '' },
-        { label: 'Refunds',   val: 0, trend: '' },
-      ],
-      sparkline: [0, 0, 0, 1, 2, 3, 3],
-    },
-    {
-      id: 'hackernews', label: 'Hacker News',
-      title: 'Show HN: Dynamic Stats', sub: 'news.ycombinator.com', timer: '0:58',
-      compactVal: '247 ▲',
-      metrics: [
-        { label: 'Rank',     val: 12,  trend: ' ▲' },
-        { label: 'Points',   val: 247, trend: ' ▲' },
-        { label: 'Comments', val: 83,  trend: ''   },
-      ],
-      sparkline: [0, 40, 90, 150, 200, 230, 247],
-    },
-    {
-      id: 'github', label: 'GitHub',
-      title: 'v1.0.0', sub: 'noahmcclung/dynamic-stats', timer: '1:05',
-      compactVal: '384 ▲',
-      metrics: [
-        { label: 'Stars',     val: 384,  trend: ' ▲' },
-        { label: 'Forks',     val: 28,   trend: ''   },
-        { label: 'Downloads', val: 1200, trend: ' ▲' },
-      ],
-      sparkline: [0, 50, 120, 220, 300, 355, 384],
-    },
-  ];
-
+  // ── Utility ──────────────────────────────────────────────────
   function fmt(n) {
     if (n >= 1000000) return (n / 1000000).toFixed(1).replace(/\.0$/, '') + 'M';
     if (n >= 10000)   return (n / 1000).toFixed(1).replace(/\.0$/, '') + 'K';
     if (n >= 1000)    return (n / 1000).toFixed(1) + 'K';
     return n.toString();
   }
-
   function sparklineSvg(values) {
     if (!values || values.length < 2) return '';
-    const lo = Math.min(...values), hi = Math.max(...values);
-    const span = hi - lo || 1;
+    const lo = Math.min(...values), hi = Math.max(...values), span = hi - lo || 1;
     const W = 100, H = 12, pad = 1;
     const pts = values.map((v, i) => {
       const x = (i / (values.length - 1)) * W;
@@ -588,17 +396,50 @@
     }).join(' ');
     return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}"/></svg>`;
   }
-
   function countUp(el, target, trend, duration) {
     const start = performance.now();
-    function step(now) {
+    (function step(now) {
       const t = Math.min((now - start) / duration, 1);
       const ease = 1 - Math.pow(1 - t, 3);
       el.textContent = fmt(Math.round(target * ease)) + trend;
       if (t < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
+    })(start);
   }
+
+  // ── Dynamic Island animation ─────────────────────────────────
+  const ICON_IMGS = {
+    youtube:     slug => `<img src="https://cdn.simpleicons.org/youtube/ffffff"      alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    instagram:   slug => `<img src="https://cdn.simpleicons.org/instagram/ffffff"    alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    tiktok:      slug => `<img src="https://cdn.simpleicons.org/tiktok/ffffff"       alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    appstore:    slug => `<img src="https://cdn.simpleicons.org/apple/ffffff"        alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    hackernews:  slug => `<img src="https://cdn.simpleicons.org/ycombinator/ffffff"  alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    github:      slug => `<img src="https://cdn.simpleicons.org/github/ffffff"       alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    x:           slug => `<img src="https://cdn.simpleicons.org/x/ffffff"            alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    revenuecat:  slug => `<img src="https://cdn.simpleicons.org/revenuecat/ffffff"   alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    shopify:     slug => `<img src="https://cdn.simpleicons.org/shopify/ffffff"      alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    stripe:      slug => `<img src="https://cdn.simpleicons.org/stripe/ffffff"       alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    mailchimp:   slug => `<img src="https://cdn.simpleicons.org/mailchimp/ffffff"    alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    loops:       slug => `<img src="https://cdn.simpleicons.org/loops/ffffff"        alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    producthunt: slug => `<img src="https://cdn.simpleicons.org/producthunt/ffffff"  alt="${slug}" style="width:17px;height:17px;display:block;">`,
+    posthog:     slug => `<img src="https://cdn.simpleicons.org/posthog/ffffff"      alt="${slug}" style="width:17px;height:17px;display:block;">`,
+  };
+
+  const MODES = [
+    { id:'youtube',    label:'YouTube',          title:'Apple Just Changed On-Device AI…', sub:'noah',                       timer:'3:03', compactVal:'53.4K ▲', metrics:[{label:'Views',val:53400,trend:' ▲'},{label:'Likes',val:1318,trend:''},{label:'Comments',val:91,trend:''}],           sparkline:[0,4000,12000,24000,36000,47000,53400] },
+    { id:'instagram',  label:'Instagram',        title:'The edit you didn\'t plan to post.',sub:'Reel',                      timer:'0:33', compactVal:'2.1M ▲',  metrics:[{label:'Views',val:2100000,trend:' ▲'},{label:'Likes',val:84200,trend:' ▲'},{label:'Comments',val:1340,trend:''}],     sparkline:[0,200000,600000,1100000,1600000,1950000,2100000] },
+    { id:'tiktok',     label:'TikTok',           title:'Packed my bag in 60 seconds ⚡',    sub:'Video',                     timer:'1:17', compactVal:'842K ▲',  metrics:[{label:'Views',val:842000,trend:' ▲'},{label:'Likes',val:61300,trend:' ▲'},{label:'Comments',val:892,trend:''}],       sparkline:[0,80000,220000,400000,600000,740000,842000] },
+    { id:'appstore',   label:'App Store Connect',title:'Haze — Immersive Weather',          sub:'Sales & downloads',         timer:'6:59', compactVal:'3',       metrics:[{label:'Downloads',val:3,trend:''},{label:'Purchases',val:0,trend:''},{label:'Refunds',val:0,trend:''}],               sparkline:[0,0,0,1,2,3,3] },
+    { id:'hackernews', label:'Hacker News',      title:'Show HN: Dynamic Stats',            sub:'news.ycombinator.com',      timer:'0:58', compactVal:'247 ▲',   metrics:[{label:'Rank',val:12,trend:' ▲'},{label:'Points',val:247,trend:' ▲'},{label:'Comments',val:83,trend:''}],             sparkline:[0,40,90,150,200,230,247] },
+    { id:'github',     label:'GitHub',           title:'v1.0.0',                            sub:'noahmcclung/dynamic-stats', timer:'1:05', compactVal:'384 ▲',   metrics:[{label:'Stars',val:384,trend:' ▲'},{label:'Forks',val:28,trend:''},{label:'Downloads',val:1200,trend:' ▲'}],           sparkline:[0,50,120,220,300,355,384] },
+    { id:'x',          label:'X',                title:'One more thing. It\'s not a laptop.',sub:'@noahmcclung',              timer:'1:33', compactVal:'84.2K ▲', metrics:[{label:'Impressions',val:84200,trend:' ▲'},{label:'Likes',val:1240,trend:' ▲'},{label:'Replies',val:93,trend:''}],             sparkline:[0,2000,8000,22000,45000,68000,84200] },
+    { id:'revenuecat', label:'RevenueCat',       title:'Dynamic Stats',                     sub:'Monthly',                   timer:'2:17', compactVal:'$847 ▲',  metrics:[{label:'MRR',val:847,trend:' ▲'},{label:'Subscribers',val:213,trend:' ▲'},{label:'New',val:12,trend:''}],                       sparkline:[0,80,180,320,520,710,847] },
+    { id:'shopify',    label:'Shopify',          title:'Black Friday Sale',                 sub:'Store',                     timer:'0:44', compactVal:'14 ▲',    metrics:[{label:'Orders',val:14,trend:' ▲'},{label:'Revenue',val:862,trend:' ▲'},{label:'Sessions',val:503,trend:''}],                   sparkline:[0,2,4,7,10,12,14] },
+    { id:'stripe',     label:'Stripe',           title:'Pro Plan',                          sub:'Monthly payments',          timer:'3:28', compactVal:'43 ▲',    metrics:[{label:'Payments',val:43,trend:' ▲'},{label:'MRR',val:2100,trend:' ▲'},{label:'Customers',val:8,trend:''}],                     sparkline:[0,5,12,20,30,38,43] },
+    { id:'mailchimp',  label:'Mailchimp',        title:'The Weekly Edit — Dec 2026',        sub:'Campaign',                  timer:'0:21', compactVal:'4,147 ▲', metrics:[{label:'Opened',val:4147,trend:' ▲'},{label:'Clicked',val:525,trend:''},{label:'Subs',val:12800,trend:''}],                     sparkline:[0,800,2000,3100,3700,4000,4147] },
+    { id:'loops',      label:'Loops',            title:'December Roundup',                  sub:'Broadcast',                 timer:'1:08', compactVal:'3,372 ▲', metrics:[{label:'Opened',val:3372,trend:' ▲'},{label:'Clicked',val:437,trend:''},{label:'Subs',val:12000,trend:''}],                     sparkline:[0,600,1500,2300,2900,3200,3372] },
+    { id:'producthunt',label:'Product Hunt',     title:'Dynamic Stats',                     sub:'producthunt.com',           timer:'2:45', compactVal:'342 ▲',   metrics:[{label:'Upvotes',val:342,trend:' ▲'},{label:'Comments',val:47,trend:''},{label:'Rank',val:3,trend:' ▲'}],                       sparkline:[0,40,100,180,260,310,342] },
+    { id:'posthog',    label:'PostHog',          title:'Dynamic Stats',                     sub:'posthog.com',               timer:'4:12', compactVal:'1.2K ▲',  metrics:[{label:'Events',val:12400,trend:' ▲'},{label:'Users',val:1240,trend:' ▲'},{label:'Sessions',val:847,trend:''}],                 sparkline:[0,2000,4500,7200,9800,11500,12400] },
+  ];
 
   const island     = document.getElementById('island');
   const cIcon      = document.getElementById('island-compact-icon');
@@ -615,58 +456,176 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function setCompact(mode) {
-    cIcon.innerHTML  = ICONS[mode.id];
+    cIcon.innerHTML  = ICON_IMGS[mode.id](mode.id);
     cVal.textContent = mode.compactVal;
   }
-
   function setExpanded(mode) {
-    eIcon.innerHTML    = ICONS[mode.id];
+    eIcon.innerHTML    = ICON_IMGS[mode.id](mode.id);
     eTitle.textContent = mode.title;
     eSub.textContent   = mode.sub;
     eTimer.textContent = mode.timer;
     eMetrics.innerHTML = mode.metrics.map(m =>
-      `<div class="island__metric">
-         <div class="island__metric-label">${m.label}</div>
-         <div class="island__metric-value" data-target="${m.val}" data-trend="${m.trend}">${fmt(m.val)}${m.trend}</div>
-       </div>`
+      `<div class="island__metric"><div class="island__metric-label">${m.label}</div><div class="island__metric-value" data-target="${m.val}" data-trend="${m.trend}">${fmt(m.val)}${m.trend}</div></div>`
     ).join('');
     eSparkline.innerHTML = sparklineSvg(mode.sparkline);
   }
-
   function runCycle() {
-    if (reducedMotion) {
-      const mode = MODES[0];
-      setExpanded(mode);
-      labelEl.textContent = mode.label;
-      island.classList.add('is-expanded');
-      return;
-    }
-
+    if (reducedMotion) { setExpanded(MODES[0]); labelEl.textContent = MODES[0].label; island.classList.add('is-expanded'); return; }
     const mode = MODES[modeIdx];
     island.classList.remove('is-expanded');
     setCompact(mode);
     labelEl.textContent = mode.label;
-
     setTimeout(() => {
       island.classList.add('is-expanded');
       setExpanded(mode);
-
-      setTimeout(() => {
-        island.querySelectorAll('.island__metric-value').forEach(el => {
-          countUp(el, parseInt(el.dataset.target, 10), el.dataset.trend, 1400);
-        });
-      }, 280);
-
-      setTimeout(() => {
-        island.classList.remove('is-expanded');
-        modeIdx = (modeIdx + 1) % MODES.length;
-        setTimeout(runCycle, 650);
-      }, 3600);
-
+      setTimeout(() => { island.querySelectorAll('.island__metric-value').forEach(el => countUp(el, +el.dataset.target, el.dataset.trend, 1400)); }, 280);
+      setTimeout(() => { island.classList.remove('is-expanded'); modeIdx = (modeIdx + 1) % MODES.length; setTimeout(runCycle, 650); }, 3600);
     }, 2000);
   }
-
   setTimeout(runCycle, 800);
+
+  // ── Platform tabs ─────────────────────────────────────────────
+  const PLATFORM_DATA = {
+    youtube:    { name:'YouTube',      icon:'youtube',      desc:'Views, likes and comments on a new upload. Tracks from the moment you publish, updated every 5 minutes.',      trigger:'Starts automatically when you post a public video.',          islandMode:0  },
+    instagram:  { name:'Instagram',    icon:'instagram',    desc:'Views, likes and comments on a Reel, tracked from the moment you share it.',                                    trigger:'Starts when you share a new Reel.',                            islandMode:1  },
+    tiktok:     { name:'TikTok',       icon:'tiktok',       desc:'Views, likes and comments on a video, live from the moment it goes up.',                                        trigger:'Starts when you post a new video.',                            islandMode:2  },
+    x:          { name:'X',            icon:'x',            desc:'Impressions, likes and replies on any post.',                                                                   trigger:'Paste the post URL to start.',                                islandMode:6  },
+    revenuecat: { name:'RevenueCat',   icon:'revenuecat',   desc:'MRR, active subscribers and new subscriptions across your app.',                                                trigger:'Connect your RevenueCat account once.',                        islandMode:7  },
+    shopify:    { name:'Shopify',      icon:'shopify',      desc:'Orders, revenue and sessions from your store.',                                                                  trigger:'Connect your Shopify account once.',                           islandMode:8  },
+    stripe:     { name:'Stripe',       icon:'stripe',       desc:'Payments, MRR and new customers from your Stripe account.',                                                     trigger:'Connect your Stripe account once.',                            islandMode:9  },
+    mailchimp:  { name:'Mailchimp',    icon:'mailchimp',    desc:'Subscriber count, opens and clicks for your latest campaign.',                                                   trigger:'Connects to your Mailchimp audience.',                         islandMode:10 },
+    loops:      { name:'Loops',        icon:'loops',        desc:'Subscriber count and email engagement from your Loops list.',                                                    trigger:'Connect your Loops account once.',                             islandMode:11 },
+    producthunt:{ name:'Product Hunt', icon:'producthunt',  desc:'Upvotes, comments and rank for your launch.',                                                                   trigger:'Paste your product URL to start.',                             islandMode:12 },
+    posthog:    { name:'PostHog',      icon:'posthog',      desc:'Events, users and sessions from your PostHog project.',                                                         trigger:'Connect with your PostHog API key.',                           islandMode:13 },
+    appstore:   { name:'App Store',    icon:'apple',        desc:'Downloads, proceeds, purchases and review status from App Store Connect.',                                      trigger:'Starts on submission and again on release.',                   islandMode:3  },
+    github:     { name:'GitHub',       icon:'github',       desc:'Stars, forks and release downloads from your repository.',                                                      trigger:'Starts when you publish a release.',                           islandMode:5  },
+    hackernews: { name:'Hacker News',  icon:'ycombinator',  desc:'Rank, points and comments on your post.',                                                                       trigger:'Paste the post URL. No account needed.',                       islandMode:4  },
+  };
+
+
+  const SLUG_MAP = { appstore:'apple', hackernews:'ycombinator' };
+  function islandStaticHtml(modeIdx) {
+    const m = MODES[modeIdx];
+    const iconSlug = SLUG_MAP[m.id] || m.id;
+    return `<div class="island-static" aria-hidden="true">
+      <div class="island-static__top">
+        <span class="island-static__icon"><img src="https://cdn.simpleicons.org/${iconSlug}/ffffff" alt="" style="width:14px;height:14px;"></span>
+        <span class="island-static__title">${m.title}</span>
+        <span class="island-static__timer">${m.timer}</span>
+      </div>
+      <div class="island-static__metrics">
+        ${m.metrics.map(mt => `<div class="island-static__metric"><span class="island-static__label">${mt.label}</span><span class="island-static__value">${fmt(mt.val)}${mt.trend}</span></div>`).join('')}
+      </div>
+      <div class="island-static__sparkline">${sparklineSvg(m.sparkline)}</div>
+    </div>`;
+  }
+
+  function placeholderHtml(name) {
+    return `<div class="platform-detail__placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><p>Stats tracked<br>in the app</p></div>`;
+  }
+
+  const pdInner  = document.getElementById('platform-detail-inner');
+  const pdIcon   = document.getElementById('pd-icon');
+  const pdName   = document.getElementById('pd-name');
+  const pdDesc   = document.getElementById('pd-desc');
+  const pdTrigger= document.getElementById('pd-trigger');
+  const pdVisual = document.getElementById('pd-visual');
+  let pdAutoTimer = null;
+  let pdUserInteracted = false;
+
+  function switchPlatform(pid, skipAnim) {
+    const p = PLATFORM_DATA[pid];
+    if (!p) return;
+    if (!skipAnim) pdInner.classList.add('is-switching');
+    setTimeout(() => {
+      pdIcon.src = `https://cdn.simpleicons.org/${p.icon}/ffffff`;
+      pdIcon.alt = p.name;
+      pdName.textContent    = p.name;
+      pdDesc.textContent    = p.desc;
+      pdTrigger.textContent = p.trigger;
+      pdVisual.innerHTML    = p.islandMode !== null ? islandStaticHtml(p.islandMode) : placeholderHtml(p.name);
+      pdInner.classList.remove('is-switching');
+    }, skipAnim ? 0 : 180);
+
+    document.querySelectorAll('.ptab').forEach(t => {
+      const active = t.dataset.pid === pid;
+      t.classList.toggle('is-active', active);
+      t.setAttribute('aria-selected', active);
+    });
+  }
+
+  document.querySelectorAll('.ptab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      pdUserInteracted = true;
+      clearTimeout(pdAutoTimer);
+      switchPlatform(tab.dataset.pid);
+    });
+  });
+
+  // Auto-cycle through platforms
+  const pidList = Object.keys(PLATFORM_DATA);
+  let pdIdx = 0;
+  function autoCyclePlatform() {
+    if (pdUserInteracted) return;
+    pdIdx = (pdIdx + 1) % pidList.length;
+    switchPlatform(pidList[pdIdx]);
+    pdAutoTimer = setTimeout(autoCyclePlatform, 3500);
+  }
+  pdAutoTimer = setTimeout(autoCyclePlatform, 3500);
+
+  // ── Screenshots carousel ──────────────────────────────────────
+  const track    = document.getElementById('screenshots-track');
+  const prevBtn  = document.getElementById('ss-prev');
+  const nextBtn  = document.getElementById('ss-next');
+  const navEl    = document.getElementById('screenshots-nav');
+  const slides   = track.querySelectorAll('.screenshots-slide');
+  const total    = slides.length;
+  let ssIdx = 0;
+  let ssAutoTimer = null;
+
+  // Build dots
+  slides.forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.className = 'screenshots-dot' + (i === 0 ? ' is-active' : '');
+    dot.setAttribute('aria-label', `Screenshot ${i + 1}`);
+    dot.addEventListener('click', () => goToSlide(i, true));
+    navEl.appendChild(dot);
+  });
+
+  function goToSlide(idx, userAction) {
+    ssIdx = idx;
+    track.style.transform = `translateX(${-100 * idx}%)`;
+    navEl.querySelectorAll('.screenshots-dot').forEach((d, i) => d.classList.toggle('is-active', i === idx));
+    prevBtn.disabled = idx === 0;
+    nextBtn.disabled = idx === total - 1;
+    if (userAction) { clearTimeout(ssAutoTimer); startSSAuto(); }
+  }
+
+  function startSSAuto() {
+    clearTimeout(ssAutoTimer);
+    ssAutoTimer = setTimeout(() => {
+      goToSlide((ssIdx + 1) % total, false);
+      startSSAuto();
+    }, 3800);
+  }
+
+  prevBtn.addEventListener('click', () => goToSlide(Math.max(0, ssIdx - 1), true));
+  nextBtn.addEventListener('click', () => goToSlide(Math.min(total - 1, ssIdx + 1), true));
+
+  // Touch swipe
+  let ssStartX = 0;
+  track.addEventListener('touchstart', e => { ssStartX = e.touches[0].clientX; }, { passive: true });
+  track.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - ssStartX;
+    if (Math.abs(dx) > 40) goToSlide(dx < 0 ? Math.min(total - 1, ssIdx + 1) : Math.max(0, ssIdx - 1), true);
+  });
+
+  // Start carousel when in view
+  const ssObs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { startSSAuto(); ssObs.unobserve(e.target); } });
+  }, { threshold: 0.3 });
+  ssObs.observe(document.getElementById('screenshots-stage'));
+  goToSlide(0, false);
 </script>
 
 </body>
